@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NoteKu - Platform Catatan Belajar Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <section id="landing" style="display:block;">
+      <h1>Selamat Datang di <span class="highlight">NoteKu</span>!</h1>
+      <p id="changingText">Platform berbagi catatan belajar digital untuk pelajar Indonesia.</p>
+      <button class="btn" onclick="showLogin()">Masuk</button>
+      <button class="btn" onclick="showRegister()">Daftar Sekarang</button>
+    </section>
+
+    <section id="login">
+      <h1>Masuk ke NoteKu</h1>
+      <form>
+        <input type="text" placeholder="Nama pengguna" required />
+        <input type="password" placeholder="Kata sandi" required />
+        <button type="submit" class="btn">Login</button>
+      </form>
+      <p>Belum punya akun? <span class="link" onclick="showRegister()">Daftar Sekarang</span></p>
+    </section>
+
+    <section id="register">
+      <h1>Buat Akun Baru</h1>
+      <form>
+        <input type="text" placeholder="Nama lengkap" required />
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Kata sandi" required />
+        <button type="submit" class="btn">Daftar</button>
+      </form>
+      <p>Sudah punya akun? <span class="link" onclick="showLogin()">Login Sekarang</span></p>
+    </section>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
